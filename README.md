@@ -96,7 +96,7 @@ Algoritma Menu Cek Diskon
 
 Flowchart menu cek diskon
 
-<img width="664" height="1636" alt="image" src="https://github.com/user-attachments/assets/9611358b-c283-4a57-a067-f7a68de122a1" />
+<img width="664" height="1636" alt="image" src="https://github.com/user-attachments/assets/8271ee27-85f2-4e94-96dc-659919967686" />
 
 Algoritma Menu Informasi Program
 1. Mulai.
