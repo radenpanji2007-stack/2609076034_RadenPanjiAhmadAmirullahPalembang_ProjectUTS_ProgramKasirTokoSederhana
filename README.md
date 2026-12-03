@@ -1,14 +1,15 @@
-# 2609076034_RadenPanjiAhmadAmirullahPalembang_ProjectUTS_ProgramKasirTokoSederhana
-Transaksi jual beli di toko kecil setiap hari melibatkan perhitungan yang sama, yaitu menjumlahkan harga barang, menentukan apakah pembeli berhak mendapat diskon, menghitung total yang harus dibayar, lalu menghitung uang kembalian. Jika semua itu dilakukan secara manual atau dengan kalkulator, kesalahan mudah terjadi, terutama ketika jenis barang yang dibeli banyak dan aturan diskon berlaku bertingkat sesuai besar total belanja.
+# Program Kasir Toko Sederhana
 
-Selain pembayaran individu, pembayaran bersama atau patungan juga sering terjadi, misalnya ketika sekelompok orang makan bersama dan tagihan harus dibagi rata. Hasil pembagian tidak selalu bulat sehingga menyisakan beberapa rupiah yang harus ditangani dengan jelas agar tidak menimbulkan selisih. Di samping itu, pembeli sering ingin mengetahui lebih dahulu berapa diskon yang akan diperoleh dan berapa tambahan belanja yang diperlukan untuk mencapai tingkat diskon berikutnya.
+# Studi kasus
+Studi kasus yang digunakan dalam program ini adalah pembuatan Program Kasir Toko Sederhana Berbasis Menu menggunakan bahasa pemrograman Java. Program ini dirancang untuk membantu proses transaksi penjualan, mulai dari memasukkan data barang, menghitung subtotal dan total belanja, menentukan diskon berdasarkan jumlah pembelian, hingga menghitung total pembayaran dan kembalian. Selain itu, program ini menyediakan fitur pembagian tagihan untuk beberapa orang, pengecekan diskon, serta informasi mengenai program. Dalam penerapannya, digunakan konsep algoritma pemrograman seperti input dan output, variabel, percabangan, perulangan, array, serta fungsi untuk menjalankan setiap fitur yang tersedia.
 
-Berdasarkan kebutuhan tersebut, dibuatlah program kasir toko sederhana berbasis menu dalam bahasa Java yang berjalan pada console. Program ini mengotomatiskan perhitungan belanja, diskon, kembalian, dan pembagian tagihan, serta dilengkapi validasi input supaya tidak berhenti ketika pengguna salah memasukkan data, misalnya mengetik huruf pada kolom angka, memasukkan nilai negatif, atau membagi tagihan dengan nol orang.
+# Latar Belakang
+Transaksi jual beli di toko kecil setiap hari melibatkan perhitungan yang sama, yaitu menjumlahkan harga barang, menentukan apakah pembeli berhak mendapat diskon, menghitung total yang harus dibayar, lalu menghitung uang kembalian. Jika semua itu dilakukan secara manual atau dengan kalkulator, kesalahan mudah terjadi, terutama ketika jenis barang yang dibeli banyak dan aturan diskon berlaku bertingkat sesuai besar total belanja. Selain pembayaran individu, pembayaran bersama atau patungan juga sering terjadi, misalnya ketika sekelompok orang makan bersama dan tagihan harus dibagi rata. Hasil pembagian tidak selalu bulat sehingga menyisakan beberapa rupiah yang harus ditangani dengan jelas agar tidak menimbulkan selisih. Di samping itu, pembeli sering ingin mengetahui lebih dahulu berapa diskon yang akan diperoleh dan berapa tambahan belanja yang diperlukan untuk mencapai tingkat diskon berikutnya.
 
-Dari sisi pembelajaran, pembuatan program ini menjadi sarana menerapkan konsep dasar Algoritma Pemrograman pada kasus yang nyata dan dekat dengan kehidupan sehari-hari. Konsep yang diterapkan meliputi percabangan, perulangan, array, fungsi, serta penanganan kesalahan. Dengan menyusunnya dalam bentuk menu dan fungsi-fungsi yang terpisah, program menjadi lebih terstruktur, mudah dibaca, dan mudah dikembangkan.
+Berdasarkan kebutuhan tersebut, dibuatlah program kasir toko sederhana berbasis menu dalam bahasa Java yang berjalan pada console. Program ini mengotomatiskan perhitungan belanja, diskon, kembalian, dan pembagian tagihan, serta dilengkapi validasi input supaya tidak berhenti ketika pengguna salah memasukkan data, misalnya mengetik huruf pada kolom angka, memasukkan nilai negatif, atau membagi tagihan dengan nol orang. Dari sisi pembelajaran, pembuatan program ini menjadi sarana menerapkan konsep dasar Algoritma Pemrograman pada kasus yang nyata dan dekat dengan kehidupan sehari-hari. Konsep yang diterapkan meliputi percabangan, perulangan, array, fungsi, serta penanganan kesalahan. Dengan menyusunnya dalam bentuk menu dan fungsi-fungsi yang terpisah, program menjadi lebih terstruktur, mudah dibaca, dan mudah dikembangkan.
 
 
-Algoritma Program Utama
+# Algoritma Program Utama
 1. Mulai.
 2. Inisialisasi variabel pilihan dengan nilai 0.
 3. Tampilkan menu utama yang terdiri dari:
@@ -28,10 +29,10 @@ Algoritma Program Utama
 12. Jika pilihan bukan 5, kembali ke menu utama.
 13. Jika pilihan 5, program berakhir.
 
-Flowchart Prorgram Utama
+# Flowchart Prorgram Utama
 <img width="873" height="991" alt="image" src="https://github.com/user-attachments/assets/90d285ff-8de1-4e5a-9fbb-2fccce15477c" />
 
-Algoritma Menu Hitung Belanja
+# Algoritma Menu Hitung Belanja
 1. Mulai.
 2. Masukkan jumlah jenis barang antara 1 sampai 10.
 3. Siapkan variabel nama, harga, jumlah, dan subtotal barang.
@@ -56,11 +57,10 @@ Algoritma Menu Hitung Belanja
 18. Tampilkan jumlah kembalian dan pesan terima kasih.
 19. Selesai.
 
-Flowchart menu hitung belanja
-
+# Flowchart menu hitung belanja
 <img width="640" height="2249" alt="image" src="https://github.com/user-attachments/assets/b76a137f-471d-4c19-bbf8-f61ec5621d66" />
 
-Algoritma Menu Bagi Tagihan
+# Algoritma Menu Bagi Tagihan
 1. Mulai.
 2. Masukkan total tagihan.
 3. Masukkan jumlah orang yang akan membayar.
@@ -74,11 +74,10 @@ Algoritma Menu Bagi Tagihan
 11. Jika tidak terdapat sisa pembayaran, tampilkan keterangan bahwa tagihan terbagi rata.
 12. Selesai.
 
-Flowchart menu bagi tagihan
-
+# Flowchart menu bagi tagihan
 <img width="697" height="1636" alt="image" src="https://github.com/user-attachments/assets/f2a4b646-f1a9-4a51-a0dc-39f409a342bf" />
 
-Algoritma Menu Cek Diskon
+# Algoritma Menu Cek Diskon
 1. Mulai.
 2. Masukkan total belanja.
 3. Periksa total belanja.
@@ -94,11 +93,10 @@ Algoritma Menu Cek Diskon
 13. Tampilkan informasi tambahan belanja untuk mencapai tingkat diskon berikutnya atau informasi bahwa diskon tertinggi sudah diperoleh.
 14. Selesai.
 
-Flowchart menu cek diskon
-
+# Flowchart menu cek diskon
 <img width="664" height="1636" alt="image" src="https://github.com/user-attachments/assets/8271ee27-85f2-4e94-96dc-659919967686" />
 
-Algoritma Menu Informasi Program
+# Algoritma Menu Informasi Program
 1. Mulai.
 2. Tampilkan judul program kasir.
 3. Tampilkan bahasa pemrograman yang digunakan.
@@ -108,6 +106,5 @@ Algoritma Menu Informasi Program
 7. Tampilkan catatan penggunaan format harga.
 8. Selesai.
 
-Flowchart menu informasi program
-
+# Flowchart menu informasi program
 <img width="191" height="1417" alt="image" src="https://github.com/user-attachments/assets/973e4678-cd2b-4f06-89b0-b671591b5ae4" />
